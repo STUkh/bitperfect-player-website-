@@ -198,8 +198,8 @@ plugins.
 
 ### 2.9 What we do NOT collect
 
-We do not collect, and the App does not request: your name, phone number, precise or
-approximate location, contacts, calendar,
+We do not collect, and the App does not request: your name, phone number, precise
+location, contacts, calendar,
 photos/videos outside the music-library scan scope you grant, biometric
 data, or any advertising identifier. We do not run any advertising SDK. We
 do not sell personal data, and we do not share personal data with third
@@ -208,7 +208,8 @@ flows are the feature and service flows disclosed in this Section 2: crash repor
 in 2.1, artwork lookups in 2.6, the lyrics and headphone-profile lookups in 2.7,
 subscription verification and protected-component delivery in 2.10, sign-in emails and
 the contact address in 2.11, and promotional code verification in 2.12. Your email address
-is the one contact detail we store; Section 2.11 states how. They exist to operate features you use, not to monetize your data,
+is the one contact detail we store; Section 2.11 states how. The only location data is the country
+described in 2.10. They exist to operate features you use, not to monetize your data,
 and no recipient receives the data for its own advertising as far as its published
 terms describe.
 
@@ -227,7 +228,10 @@ to your data when the App verifies that access.
   trial, or due to renew. It receives the store's purchase record and a random identifier
   generated for your installation, which is not derived from your device's hardware or
   advertising identifiers, and the pseudonymous account identifier described in Section
-  2.11. It receives no name, contact details or music library data. See RevenueCat's
+  2.11. When your account gets a free trial or promotional access, it also receives your
+  contact email address (Section 2.11) and the country of the request, which our service
+  derives from your network address; the network address itself is not passed on. It
+  receives no name or music library data. See RevenueCat's
   [privacy policy](https://www.revenuecat.com/privacy).
 - **Installation verification and version checks.** The platform's integrity service checks that the
   installed App and device meet release security requirements. Our verification service
@@ -281,7 +285,8 @@ to your address by email through Cloudflare Email Service. We check the token or
   confirm an email sign-in, we store that address with your account. We use it only for account
   and service messages: sign-in codes, and notices about your account and subscription. We do not
   send newsletters or marketing, we do not sell the address, and we do not share it except with
-  our processor, Cloudflare. Our service does not write the address to its logs. The App shows it to you
+  our processors: Cloudflare, and RevenueCat when your account gets a free trial or promotional
+  access (Section 2.10). Our service does not write the address to its logs. The App shows it to you
   so that you can see which account is signed in.
 - **Sign-in identifier hashes.** A one-way keyed hash of your normalized email address, and a
   one-way keyed hash of your Google account identifier. A matching hash links an email sign-in and
@@ -308,7 +313,7 @@ days after their last use. The device trial record is deleted after 400 days. Th
 trial record, and the pseudonymous account identifier on a promotional voucher you
 redeemed, are kept to prevent repeated trials and repeated voucher use. Your contact email
 address is deleted when the account has no installations left (checked by a daily cleanup)
-and when you delete your account. The sign-in identifier hashes are kept until you delete
+and when you delete your account, including the copy at RevenueCat. The sign-in identifier hashes are kept until you delete
 your account. Sign-in codes are deleted after use or when they expire. Abuse-protection
 counters are kept for the current UTC day only.
 
@@ -395,7 +400,8 @@ Section 2.1 may be processed in the EU.
 If you purchase the subscription or redeem a promotional offer, RevenueCat, the
 subscription-management provider described in Section 2.10, is based in the United
 States; the purchase or entitlement record, the installation identifier and your
-pseudonymous account identifier (Section 2.11) may be processed there. The verification service, device registry, account records, settings backups and
+pseudonymous account identifier (Section 2.11), and for a free trial or promotional access also
+your contact email address and country, may be processed there. The verification service, device registry, account records, settings backups and
 promotional code verification described in Sections 2.10 to 2.12 are operated on Cloudflare and hosted in the
 European Union. Sign-in emails are sent through Cloudflare Email Service, which processes your email address to deliver them.
 
