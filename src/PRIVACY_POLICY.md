@@ -313,8 +313,7 @@ days after their last use. The device trial record is deleted after 400 days. Th
 trial record, and the pseudonymous account identifier on a promotional voucher you
 redeemed, are kept to prevent repeated trials and repeated voucher use. Your contact email
 address is deleted when the account has no installations left (checked by a daily cleanup)
-and when you delete your account. If your account got a free trial or promotional access,
-RevenueCat keeps a copy with that access record until you delete your account. The sign-in identifier hashes are kept until you delete
+and when you delete your account, including the copy at RevenueCat. The sign-in identifier hashes are kept until you delete
 your account. Sign-in codes are deleted after use or when they expire. Abuse-protection
 counters are kept for the current UTC day only.
 
