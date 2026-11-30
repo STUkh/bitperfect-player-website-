@@ -2,12 +2,12 @@
 title: "Privacy Policy"
 description: "Your music, library and history stay on your phone. No ads, no tracking. Crash reports and artist photos are on by default, and you can turn them off."
 effectiveDate: "August 5, 2026"
-lastUpdated: "November 20, 2026"
+lastUpdated: "November 30, 2026"
 ---
 
 **Effective date:** August 5, 2026
 
-**Last updated:** November 20, 2026
+**Last updated:** November 30, 2026
 
 This Privacy Policy describes what the Bitperfect Player app ("the App") collects, why it
 collects it, and what control you have over your data. The terms governing your use of the
@@ -294,8 +294,8 @@ days after their last use. The device trial record is deleted after 400 days. Th
 trial record, and the pseudonymous account identifier on a promotional voucher you
 redeemed, are kept to prevent repeated trials and repeated voucher use.
 
-**Deleting your account.** In the App: Settings → Account → Delete account, or on the
-subscription screen: Sign out → Delete account. Without the App: on our
+**Deleting your account.** In the App: Settings → Account → Danger zone → Delete account,
+then confirm twice. Without the App: on our
 [account deletion page](/delete-account/). Deletion removes your installation links, your
 settings backup, and the free-trial and promotional access of your account. It does not
 cancel a store subscription. The trial records described above stay, so a free trial cannot

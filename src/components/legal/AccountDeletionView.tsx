@@ -65,8 +65,8 @@ export function AccountDeletionView({ privacyHref = withBase('/privacy'), classN
           >
             <ol className="flex flex-col">
               <Step n={1}>Open Bitperfect Player</Step>
-              <Step n={2}>Go to Settings → Account, or on the subscription screen tap Sign out</Step>
-              <Step n={3}>Tap Delete account, sign in with Google and confirm</Step>
+              <Step n={2}>Go to Settings → Account → Danger zone</Step>
+              <Step n={3}>Tap Delete account and confirm twice</Step>
             </ol>
           </WayCard>
 
@@ -74,7 +74,7 @@ export function AccountDeletionView({ privacyHref = withBase('/privacy'), classN
             tone="ivory"
             kicker="On the web · No app needed"
             title="Delete it on the web"
-            lede="Uninstalled the app or lost the phone? Sign in with the same Google account on the deletion page and confirm."
+            lede="Uninstalled the app or lost the phone? Sign in with the same Google account on the deletion page and confirm. Signed in with an email code? Write to us from that address."
           >
             <dl className={cx('grid grid-cols-[auto_1fr] gap-x-6 gap-y-3 border-t pt-5 text-body-sm', ivory.rule)}>
               <dt className={ivory.body}>Page</dt>
@@ -102,7 +102,7 @@ export function AccountDeletionView({ privacyHref = withBase('/privacy'), classN
               titleClassName="text-body font-semibold tracking-title"
               bodyClassName="mt-1 text-small text-pretty"
               items={[
-                { title: 'Your account', body: 'Your pseudonymous account ID. We never stored your name or email address.' },
+                { title: 'Your account', body: 'Your pseudonymous account ID and the email address stored with it. We never stored your name.' },
                 { title: 'Your backups', body: 'Saved settings and EQ presets.' },
                 { title: 'Your devices', body: 'The links between your account and your devices.' },
                 { title: 'Your free access', body: 'Free-trial and promotional access of the account.' },
