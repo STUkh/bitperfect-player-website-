@@ -1,6 +1,6 @@
 **Effective date:** August 5, 2026
 
-**Last updated:** November 24, 2026
+**Last updated:** November 30, 2026
 
 This Privacy Policy describes what the Bitperfect Player app ("the App") collects, why it
 collects it, and what control you have over your data. The terms governing your use of the
@@ -317,8 +317,8 @@ and when you delete your account, including the copy at RevenueCat. The sign-in 
 your account. Sign-in codes are deleted after use or when they expire. Abuse-protection
 counters are kept for the current UTC day only.
 
-**Deleting your account.** In the App: Settings → Account → Delete account, or on the
-subscription screen: Sign out → Delete account. Without the App: on our
+**Deleting your account.** In the App: Settings → Account → Danger zone → Delete account,
+then confirm twice. Without the App: on our
 [account deletion page](/delete-account/). Deletion removes your installation links, your
 settings backup, your contact email address, your sign-in identifier hashes, and the
 free-trial and promotional access of your account. It does not cancel a store subscription.
