@@ -2,12 +2,12 @@
 title: "Terms of Use"
 description: "Terms for using Bitperfect Player: the subscription, free trial, billing, cancellation and refunds."
 effectiveDate: "August 31, 2026"
-lastUpdated: "November 20, 2026"
+lastUpdated: "November 30, 2026"
 ---
 
 **Effective date:** August 31, 2026
 
-**Last updated:** November 20, 2026
+**Last updated:** November 30, 2026
 
 These Terms of Use ("Terms") govern your use of the Bitperfect Player app ("the App").
 They cover the subscription, the free trial, billing, cancellation and refunds, and the
@@ -22,10 +22,11 @@ Contact: support@bit-perfect.com
 
 - Bitperfect Player is a **subscription app**. There is one
   **auto-renewing annual subscription**, and the store shows its price before you confirm.
-- Eligible new customers may receive a free trial only when the current app-store offer
-  includes one. The store shows the applicable duration, eligibility, and end date before
-  you confirm. If you do not cancel before that trial ends, the first year is charged
-  automatically.
+- After you sign in, the App may offer a **14-day free trial without a payment method**.
+  It is given once per account and once per device, and it ends on its own: nothing is
+  charged when it ends. Where a store offer itself includes a trial phase, the store shows
+  its duration and end date before you confirm, and the first year is charged
+  automatically unless you cancel before that store trial ends.
 - Everything is billed by the app store you downloaded the App from, never by us and never
   on this website. The store shows you the price in your own currency before you confirm.
 - **Cancel any time in your store account.** Cancelling stops the next renewal; you keep
@@ -113,14 +114,20 @@ shows the applicable charge before you confirm. Reducing capacity is scheduled t
 effect at the next renewal; the current higher capacity remains available until then. The
 store shows the effective date and any immediate charge before you confirm.
 
-### 4.2 Free trial for eligible new customers
+### 4.2 Free trial
 
-Eligible new customers may receive a free trial only when their current app-store offering
-contains a free trial phase. Eligibility and the duration are configured by the store, not
-by us. The store tells you before you confirm whether a trial applies to you and when it
-ends. Where no trial is offered, the subscription begins immediately and is charged at the
-price shown. The store may change or withdraw a trial for future customers at any time;
-that does not affect a trial already running.
+**Trial in the App.** After you sign in, the App may offer a free trial of the complete App,
+currently **14 days**. We give this trial, not the store: no payment method is needed, no
+subscription is started, and nothing is charged when it ends. When it ends, the App is not
+usable until you subscribe. A trial is given once per account and once per device; it needs
+Google Play services on the device, and it is not offered to an account that has redeemed
+a promotional voucher. We decide eligibility, and we may change or withdraw the trial for
+future customers at any time; that does not affect a trial already running.
+
+**Trial in a store offer.** Where your current app-store offering contains a free trial
+phase, eligibility and duration are configured by the store. The store tells you before you
+confirm whether that trial applies to you and when it ends. Where no store trial is offered,
+the subscription begins immediately and is charged at the price shown.
 
 ### 4.3 Price and currency
 
@@ -137,7 +144,7 @@ this website are for information and may lag behind the store.
 
 The subscription renews automatically:
 
-- **After a free trial:** unless you cancel **before the trial ends**, your payment method
+- **After a store free trial:** unless you cancel **before the trial ends**, your payment method
   is charged for the first year automatically, at the price the store showed you, on the
   day the trial ends. To be safe, cancel at least 24 hours before the trial ends. Stores
   begin processing renewals shortly before the period expires.
@@ -171,7 +178,7 @@ us:
   subscription.
 
 Cancelling takes effect **at the end of the period you have already paid for**: you keep
-full access until then, and you are not charged again. Cancelling during the free trial
+full access until then, and you are not charged again. Cancelling during a store free trial
 ends access when the trial ends and means no charge is taken. Neither deleting the App nor
 deleting your account with us cancels a subscription on its own. Keeping
 track of your renewal date is your responsibility; the store shows it in your subscriptions
@@ -258,7 +265,8 @@ subscription. Support may be provided in English only.
   their security configuration.
 - **Your backups.** You are solely responsible for backing up your audio files and for how
   your network storage (FTP/WebDAV/SMB) is set up. Keep your own backups.
-- **Your account.** You sign in with a Google account to use the App (see the Privacy
+- **Your account.** You sign in with a Google account or with a code sent to your email
+  address to use the App (see the Privacy
   Policy, Section 2.11). Keep that account secure: you are responsible for what is done
   with it. You can delete your account at any time.
 - **Your hearing and your equipment.** You are responsible for the volume levels you set
